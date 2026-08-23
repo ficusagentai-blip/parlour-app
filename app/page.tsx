@@ -211,7 +211,7 @@ export default function Home() {
               every single visit.
             </p>
             <a
-              href="https://wa.me/91XXXXXXXXXX"
+              href="https://wa.me/918291436430"
               className="inline-block mt-4 border border-white/30 px-5 py-2.5 text-xs uppercase tracking-widest2 hover:border-white/60 transition-colors rounded-sm"
             >
               Chat on WhatsApp →
@@ -226,8 +226,8 @@ export default function Home() {
               <br />
               Maharashtra, India
             </p>
-            <a href="tel:+91XXXXXXXXXX" className="text-sm text-white/70">
-              +91 XXXXX XXXXX
+            <a href="tel:+918291436430" className="text-sm text-white/70">
+              +91 82914 36430
             </a>
           </div>
           <div>
