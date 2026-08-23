@@ -222,7 +222,9 @@ export default function Home() {
               Visit Us
             </p>
             <p className="text-sm text-white/70 mb-3">
-              Shop No. XX, Main Road,
+              Room No. 504, A-Wing, Pocket No. 4,
+              <br />
+              MHADA Colony, Khoni Pada,
               <br />
               Maharashtra, India
             </p>
